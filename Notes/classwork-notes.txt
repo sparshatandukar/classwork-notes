@@ -1,0 +1,46 @@
+Understanding index.html
+
+A heading <h1> that displays the title.
+An <input> field (id="inputField") where users can type text.
+A “Submit” button (id="submitBtn") that triggers actions when clicked.
+A <p> tag (id="output") where results or messages are shown.
+A <div> (id="buttonContainer") used to hold dynamically created buttons.
+An “Add New Button” button (id="addBtn") that generates new buttons.
+The page links to a JavaScript file (script-step3.js) which contains the logic for event handling.
+
+Understanding script-step2.js
+
+Waits for a click event on the “Submit” button.
+When clicked it gets the input text and shows it as:
+“You entered: HelloWorld”
+It demonstrates a basic event listener and DOM update.
+
+ Understanding script-step3.js
+
+It keeps the same Submit button behavior as Step 2.
+It adds functionality to create new buttons when “Add New Button” is clicked.
+It Uses event delegation:
+Instead of adding a listener to each button, it listens on the container.
+When any button inside it is clicked it shows alert:
+“You clicked New Button”
+It demonstrates dynamic DOM manipulation and efficient event handling.
+
+ Understanding script-step4.js
+
+In this step input validation is added
+It handles errors which means if it is empty it shows error messages and if not empty displays messages.
+
+Dynamic Buttons:
+By clicking add new button it created new buttons dynamically.
+
+Event delegation:
+Listens for clicks on the container, not each button.
+When any new button is clicked it shows an alert with its text.
+
+Understanding script-step5.js
+
+In this step observer pattern is added. 
+It introduces a list (observers) to keep track of multiple elements that react to input changes.
+When the user types in the input field, all observer buttons update automatically with the new value.
+
+
